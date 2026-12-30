@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="INSPIRATION – The Software Trainer. Explore web development, app development, AI, cybersecurity, design, and technology training.">
+<meta name="theme-color" content="#0b0b0b">
+<title>INSPIRATION | The Software Trainer</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="trainers.css">
+</head>
+
+<body>
+
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<header>
+  <div class="container navbar">
+    <a href="#home" class="logo" aria-label="INSPIRATION home">
+      <span class="logo-mark"><img class="logo-emblem" src="navlogo.png" alt="INSPIRATION"></span>
+      <span class="logo-copy">
+        INSPIRATION
+        <small>The Software Trainer</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#trainers">Our Trainers</a></li>
+      <li><a href="#training">Institutional Training</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-search-item">
+        <form class="nav-search" id="siteSearchForm" role="search">
+          <label class="sr-only" for="siteSearch">Search this website</label>
+          <input
+            type="search"
+            id="siteSearch"
+            placeholder="Search this site"
+            autocomplete="off"
+            aria-label="Search this website"
+            aria-controls="siteSearchResults"
+            aria-expanded="false"
+          >
+          <button type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          </button>
+          <div class="search-results" id="siteSearchResults" hidden>
+            <p class="search-status" id="siteSearchStatus" aria-live="polite"></p>
+            <ul id="siteSearchResultList"></ul>
+          </div>
+        </form>
+      </li>
+    </ul>
+
+    <a href="#contact" class="btn nav-contact">Let's Talk ↗</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="hero" id="home">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="Nishchay.jpeg" aria-hidden="true" tabindex="-1">
+    <source src="gemini_generated_video_af4a2b0e.mp4" type="video/mp4">
+  </video>
+
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="hero-tag"><span></span> Technology Education & Training</div>
+
+      <h1>
+        Learn Skills.<br>
+        Build <span class="red">Ideas.</span><br>
+        <span class="outline-text">Create Impact.</span>
+      </h1>
+
+      <p class="hero-copy">
+        Practical technology learning designed to help students and aspiring developers
+        understand digital tools, explore creative ideas, and build real projects step by step.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#courses" class="btn">Explore Courses <span>↗</span></a>
+        <a href="#about" class="btn btn-outline">Discover INSPIRATION</a>
+      </div>
+
+      <p class="hero-note">LEARN · PRACTICE · BUILD · IMPROVE</p>
+    </div>
+
+    <div class="hero-visual" aria-label="Technology illustration">
+      <div class="tech-circle">
+        <div class="tech-symbol">&lt;/&gt;</div>
+      </div>
+
+      <div class="float-card one">
+        <div class="float-icon">⌘</div>
+        <strong>Creative Coding</strong>
+        <small>Think. Design. Develop.</small>
+      </div>
+
+      <div class="float-card two">
+        <div class="float-icon">✦</div>
+        <strong>Future Skills</strong>
+        <small>Build your next idea</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="topics-strip">
+  <div class="container topics-track">
+    <span>Web Development</span>
+    <span>App Development</span>
+    <span>Artificial Intelligence</span>
+    <span>Cybersecurity</span>
+    <span>Creative Design</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <div class="about-visual-content">
+        <h3>Technology made practical.</h3>
+        <p>Understand concepts by creating, testing and improving projects.</p>
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <span class="section-label">About INSPIRATION</span>
+      <h2 class="section-title">We turn curiosity into <span class="red">capability.</span></h2>
+
+      <p>
+        INSPIRATION – The Software Trainer is a technology education and training
+        initiative focused on making software concepts easier to understand through
+        structured learning and practical activities.
+      </p>
+
+      <p>
+        From writing your first lines of code to exploring modern digital tools,
+        our goal is to make learning clear, approachable, and project-oriented.
+      </p>
+
+      <ul class="check-list">
+        <li>Beginner-friendly explanations</li>
+        <li>Hands-on practice and project-based learning</li>
+        <li>Step-by-step guidance through technical concepts</li>
+        <li>Learning pathways for students and aspiring professionals</li>
+      </ul>
+
+      <a href="#contact" class="btn">Discuss Your Learning Goals ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section courses-section" id="courses">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div>
+        <span class="section-label">Learning Areas</span>
+        <h2 class="section-title">Explore our <span class="red">technology courses.</span></h2>
+        <p class="section-description">
+          Explore different areas of technology. Course content, level, duration and
+          delivery format can be discussed according to your learning requirements.
+        </p>
+      </div>
+      <a href="#contact" class="btn btn-outline">Ask About Courses ↗</a>
+    </div>
+
+    <div class="course-grid">
+
+      <article class="course-card reveal">
+        <div class="course-icon">&lt;/&gt;</div>
+        <h3>Web Development</h3>
+        <p>
+          Learn the foundations of HTML, CSS and JavaScript, then practise building
+          responsive websites and interactive pages.
+        </p>
+        <a href="#contact" data-course="Web Development">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">▣</div>
+        <h3>App Development</h3>
+        <p>
+          Explore app design, interface planning, application logic and beginner-friendly
+          ways to develop mobile app projects.
+        </p>
+        <a href="#contact" data-course="App Development">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">✦</div>
+        <h3>AI & Machine Learning</h3>
+        <p>
+          Discover AI concepts, responsible AI use, data basics, machine learning ideas
+          and practical beginner activities.
+        </p>
+        <a href="#contact" data-course="AI and Machine Learning">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">⌘</div>
+        <h3>Python Programming</h3>
+        <p>
+          Build programming fundamentals using variables, data types, conditions,
+          loops, functions and small coding projects.
+        </p>
+        <a href="#contact" data-course="Python Programming">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">◈</div>
+        <h3>Cybersecurity</h3>
+        <p>
+          Understand digital safety, password hygiene, phishing awareness, privacy
+          and responsible cybersecurity fundamentals.
+        </p>
+        <a href="#contact" data-course="Cybersecurity">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">✎</div>
+        <h3>Creative & UI/UX Design</h3>
+        <p>
+          Explore visual communication, layout, colour, user interfaces, design
+          principles and creative digital tools.
+        </p>
+        <a href="#contact" data-course="Creative and UI/UX Design">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">▤</div>
+        <h3>Data & Productivity Tools</h3>
+        <p>
+          Practise spreadsheets, data organisation, charts, presentations and
+          digital productivity workflows.
+        </p>
+        <a href="#contact" data-course="Data and Productivity Tools">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">⚙</div>
+        <h3>Robotics & IoT Concepts</h3>
+        <p>
+          Discover sensors, automation, basic electronics, embedded systems and
+          introductory Internet of Things concepts.
+        </p>
+        <a href="#contact" data-course="Robotics and IoT">Enquire about this course ↗</a>
+      </article>
+
+      <article class="course-card reveal">
+        <div class="course-icon">▱</div>
+        <h3>Institutional Training</h3>
+        <p>
+          Discuss customised technology sessions, workshops and practical learning
+          programmes for schools, colleges and organisations.
+        </p>
+        <a href="#contact" data-course="Institutional Training">Discuss a programme ↗</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="section" id="approach">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Our Approach</span>
+      <h2 class="section-title">Learn by <span class="red">doing.</span></h2>
+      <p class="section-description">
+        A simple learning approach that helps turn unfamiliar concepts into
+        understandable skills through practice and reflection.
+      </p>
+    </div>
+
+    <div class="method-grid">
+      <article class="method-card reveal">
+        <div class="method-number">01 / UNDERSTAND</div>
+        <h3>Learn the Basics</h3>
+        <p>Start with clear explanations, important terms and simple examples.</p>
+      </article>
+
+      <article class="method-card reveal">
+        <div class="method-number">02 / PRACTISE</div>
+        <h3>Try It Yourself</h3>
+        <p>Apply new concepts through exercises and guided practical work.</p>
+      </article>
+
+      <article class="method-card reveal">
+        <div class="method-number">03 / CREATE</div>
+        <h3>Build Projects</h3>
+        <p>Combine skills to create websites, programs, designs or prototypes.</p>
+      </article>
+
+      <article class="method-card reveal">
+        <div class="method-number">04 / IMPROVE</div>
+        <h3>Review & Refine</h3>
+        <p>Find errors, test solutions and improve your work with feedback.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section class="section profile-section" id="profile">
+  <div class="container profile-grid">
+
+    <div class="profile-card reveal">
+      <a href="https://nishchayjainportfolio.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nishchay Jain's portfolio">
+        <img
+          src="mamber/0%20Founder%20%26%20Lead%20Technology%20Educator.jpeg"
+          alt="Nishchay Jain - Founder and Lead Technology Educator"
+          class="profile-photo"
+        >
+      </a>
+
+      <h3><a class="profile-portfolio-link" href="https://nishchayjainportfolio.netlify.app/" target="_blank" rel="noopener noreferrer">Nishchay Jain ↗</a></h3>
+
+      <div class="profile-role">
+        Founder &amp; Lead Technology Educator
+      </div>
+
+      <p>
+        Developer · Computer Instructor · Technology Educator
+      </p>
+    </div>
+
+    <div class="profile-content reveal">
+      <span class="section-label">Founder &amp; Lead Technology Educator</span>
+
+      <h2 class="section-title">
+        Meet your <span class="red">technology guide.</span>
+      </h2>
+
+      <p>
+        Nishchay Jain is the Founder &amp; Lead Technology Educator of INSPIRATION –
+        The Software Trainer. He leads practical technology education focused on
+        programming fundamentals and creative digital learning.
+      </p>
+
+      <p>
+        The teaching approach emphasises simple explanations, guided practice,
+        creative problem-solving and the gradual development of technical confidence.
+      </p>
+
+      <div class="profile-pills">
+        <span class="pill">Web Technologies</span>
+        <span class="pill">Python</span>
+        <span class="pill">AI Concepts</span>
+        <span class="pill">Digital Skills</span>
+        <span class="pill">Project-Based Learning</span>
+      </div>
+
+      <div class="profile-actions">
+        <a href="#contact" class="btn">Connect About Training ↗</a>
+        <a href="https://nishchayjainportfolio.netlify.app/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Visit Nishchay's Portfolio ↗</a>
+        <a
+          href="INSPIRATION_EdTech_Poster_A3_Print (1).pdf"
+          class="btn btn-outline"
+          target="_blank"
+          rel="noopener"
+        >
+          View / Download Poster ↗
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- OUR TRAINERS -->
+<section class="trainers-directory section" id="trainers" aria-labelledby="trainerDirectoryTitle">
+  <div class="container">
+    <div class="trainers-section-heading reveal">
+      <div>
+        <span class="section-label">Our Company Trainers</span>
+        <h2 class="section-title" id="trainerDirectoryTitle">Meet Our <span class="red">Trainers.</span></h2>
+      </div>
+      <p>Meet our experienced training team and explore their areas of expertise.</p>
+    </div>
+    <div class="trainer-grid" id="trainerGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- INSTITUTIONAL TRAINING -->
+<section class="section" id="training">
+  <div class="container">
+    <div class="training-box reveal">
+      <div>
+        <span class="section-label">For Institutions</span>
+        <h2 class="section-title">Bring practical technology learning to your <span class="red">classroom.</span></h2>
+
+        <p>
+          Interested in technology sessions for students, educators, schools,
+          colleges or organisations? Get in touch to discuss the subject area,
+          learner level, objectives and possible delivery format.
+        </p>
+
+        <p>
+          Each programme can be discussed according to the institution's needs,
+          available resources and agreed scope.
+        </p>
+
+        <a href="#contact" class="btn">Discuss Institutional Training ↗</a>
+      </div>
+
+      <ul class="training-list">
+        <li>School technology workshops</li>
+        <li>College skill-development sessions</li>
+        <li>Programming and web development</li>
+        <li>AI awareness and digital literacy</li>
+        <li>Practical project-based activities</li>
+        <li>Online or offline format by arrangement</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Learner Experience</span>
+      <h2 class="section-title">Focused on meaningful <span class="red">learning.</span></h2>
+      <p class="section-description">
+        The learning approach is designed around clear explanations, practical
+        activities and projects that help learners apply what they study.
+      </p>
+    </div>
+
+    <div class="review-note reveal">
+      <strong style="color:white;">Authenticity note</strong><br>
+      No invented testimonials, ratings or learner statistics are displayed on this
+      website. Genuine reviews can be added here after receiving permission from
+      the people who provided them.
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div>
+        <h2>Ready to start learning<br>something new?</h2>
+        <p>Tell us what you want to learn or build, and start a conversation.</p>
+      </div>
+      <a href="#contact" class="btn">Get in Touch ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="section-label">Contact Us</span>
+      <h2 class="section-title">Let's build your next <span class="red">idea.</span></h2>
+
+      <p>
+        Contact INSPIRATION to discuss course enquiries, institutional training,
+        workshops or a technology project.
+      </p>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">✉</div>
+        <div>
+          <strong>Email</strong>
+          <a href="mailto:nishchaygandhi2003@gmail.com">nishchaygandhi2003@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">✉</div>
+        <div>
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/917014728365">+91 70147 28365</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">◎</div>
+        <div>
+          <strong>Training Format</strong>
+          <span>Online or offline, subject to arrangement</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-icon">⌖</div>
+        <div>
+          <strong>Location</strong>
+          <span>Contact us to discuss location and availability</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Send an enquiry</h3>
+      <p>Fill in the details below to prepare an email enquiry.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name *</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your Email *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="interest">Area of Interest *</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select a course</option>
+            <option>Web Development</option>
+            <option>App Development</option>
+            <option>AI and Machine Learning</option>
+            <option>Python Programming</option>
+            <option>Cybersecurity</option>
+            <option>Creative and UI/UX Design</option>
+            <option>Data and Productivity Tools</option>
+            <option>Robotics and IoT</option>
+            <option>Institutional Training</option>
+            <option>Other Enquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="format">Preferred Format</label>
+          <select id="format" name="format">
+            <option value="Not specified">Select format</option>
+            <option>Online</option>
+            <option>Offline</option>
+            <option>Either format</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message *</label>
+        <textarea id="message" name="message" placeholder="Tell us what you want to learn or discuss..." required></textarea>
+      </div>
+
+      <button class="btn" type="submit">Prepare Email Enquiry ↗</button>
+
+      <p class="form-disclaimer">
+        This form opens your email application with a prepared message. It does not
+        send or store information by itself. Your email application must be configured
+        to send the message.
+      </p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><img class="logo-emblem" src="reversed dark.png" alt="INSPIRATION"></span>
+      </a>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#profile">Profile</a>
+        <a href="#trainers">Our Trainers</a>
+        <a href="#training">Institutional Training</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="btn btn-outline" id="openVideoButton" type="button">▶ Watch Intro Video</button>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> INSPIRATION – The Software Trainer · Nishchay Jain.</span>
+      <span>Learn. Practise. Create.</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="trainer-dialog" id="trainerDialog" aria-labelledby="trainerDialogName">
+  <div class="trainer-dialog-inner">
+    <button class="trainer-dialog-close" id="closeTrainerDialog" type="button" aria-label="Close trainer profile">×</button>
+    <span class="section-label">Trainer profile</span>
+    <h2 id="trainerDialogName"></h2>
+    <p class="trainer-dialog-role" id="trainerDialogRole"></p>
+    <dl class="trainer-dialog-facts">
+      <div><dt>Company</dt><dd id="trainerDialogCompany"></dd></div>
+      <div><dt>Experience</dt><dd id="trainerDialogExperience"></dd></div>
+      <div><dt>Training expertise</dt><dd id="trainerDialogExpertise"></dd></div>
+    </dl>
+    <p class="trainer-dialog-bio" id="trainerDialogBio"></p>
+  </div>
+</dialog>
+
+<dialog class="batch-dialog" id="batchEnquiryDialog" aria-labelledby="batchDialogTitle">
+  <div class="video-dialog-header">
+    <div>
+      <span class="batch-kicker">INSPIRATION · 2027 NEW BATCHES</span>
+      <h2 id="batchDialogTitle">Start building your skills in 2027.</h2>
+    </div>
+    <button class="video-dialog-close" id="closeBatchDialog" type="button" aria-label="Close 2027 batch enquiry">✕</button>
+  </div>
+
+  <p class="batch-intro">Enquire about upcoming batches and tell us what you would like to learn.</p>
+
+  <form id="batchEnquiryForm">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="batch-name">Your Name *</label>
+        <input type="text" id="batch-name" name="name" placeholder="Enter your name" autocomplete="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="batch-whatsapp">WhatsApp / Phone *</label>
+        <input type="tel" id="batch-whatsapp" name="phone" placeholder="Your contact number" autocomplete="tel" required>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="batch-email">Your Email</label>
+        <input type="email" id="batch-email" name="email" placeholder="you@example.com" autocomplete="email">
+      </div>
+
+      <div class="form-group">
+        <label for="batch-interest">Course of Interest *</label>
+        <select id="batch-interest" name="course" required>
+          <option value="">Select a course</option>
+          <option value="Web Development">Web Development</option>
+          <option value="App Development">App Development</option>
+          <option value="AI and Machine Learning">AI and Machine Learning</option>
+          <option value="Python Programming">Python Programming</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+          <option value="Creative and UI/UX Design">Creative and UI/UX Design</option>
+          <option value="Data and Productivity Tools">Data and Productivity Tools</option>
+          <option value="Robotics and IoT">Robotics and IoT</option>
+          <option value="Other Enquiry">Other Enquiry</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="batch-message">Anything you would like us to know?</label>
+      <textarea id="batch-message" name="message" placeholder="Share your learning goals (optional)..."></textarea>
+    </div>
+
+    <div class="batch-form-actions">
+      <button class="btn" type="submit">Send 2027 Batch Enquiry ↗</button>
+      <button class="btn btn-outline" id="dismissBatchDialog" type="button">Maybe Later</button>
+    </div>
+
+    <p class="form-disclaimer">Your email app will open with a prepared enquiry. Nothing is sent or stored by this website.</p>
+  </form>
+</dialog>
+
+<dialog class="video-dialog" id="introVideoDialog" aria-labelledby="introVideoTitle">
+  <div class="video-dialog-header">
+    <h2 id="introVideoTitle">Meet Nishchay Jain</h2>
+    <button class="video-dialog-close" id="closeVideoButton" type="button" aria-label="Close video">✕</button>
+  </div>
+  <video class="intro-video" id="introVideo" controls playsinline preload="none" poster="mamber/0 Founder & Lead Technology Educator.jpeg">
+    <source src="gemini_generated_video_af4a2b0e.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+</dialog>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<div class="chat-widget">
+  <section class="chat-panel" id="chatPanel" aria-labelledby="chatTitle" hidden>
+    <div class="chat-header">
+      <div>
+        <span class="chat-kicker">INSPIRATION · QUICK HELP</span>
+        <h2 id="chatTitle">Ask our assistant</h2>
+      </div>
+      <button class="chat-close" id="chatClose" type="button" aria-label="Close chat">✕</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions">
+      <div class="chat-message assistant-message">
+        <p>Hi! I can help you explore courses, training options, and contact details. What would you like to know?</p>
+      </div>
+    </div>
+
+    <div class="chat-suggestions" aria-label="Suggested questions">
+      <button type="button" data-chat-prompt="What courses do you offer?">Explore courses</button>
+      <button type="button" data-chat-prompt="How can I contact you?">Contact details</button>
+    </div>
+
+    <form class="chat-form" id="chatForm">
+      <label class="sr-only" for="chatInput">Type your message</label>
+      <input id="chatInput" name="message" type="text" maxlength="300" placeholder="Ask about courses..." autocomplete="off" required>
+      <button type="submit" aria-label="Send message">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"></path><path d="m22 2-7 20-4-9-9-4Z"></path></svg>
+      </button>
+    </form>
+    <p class="chat-note">Quick answers based on this website. No messages are stored.</p>
+  </section>
+
+  <button class="chat-launcher" id="chatToggle" type="button" aria-label="Open chat assistant" aria-expanded="false" aria-controls="chatPanel">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l-2 2v-6a7.5 7.5 0 1 1 17-3.5Z"></path><path d="M8 11h.01M12 11h.01M16 11h.01"></path></svg>
+    <span>Ask Inspiration</span>
+  </button>
+</div>
+
+<script src="script.js" defer></script>
+<script src="trainers.js" defer></script>
+
+</body>
+</html>
+
+
+
+
